@@ -6,6 +6,12 @@ import markdown
 
 src, dst = sys.argv[1], sys.argv[2]
 text = open(src, encoding="utf-8").read()
+fm = re.match(r"\A---\n(.*?)\n---\n", text, flags=re.S)
+page_title = "Aristoteles Metafysiken. En läsning av boken Zeta"
+if fm:
+    t = re.search(r'^title:\s*"?(.*?)"?\s*$', fm.group(1), flags=re.M)
+    if t:
+        page_title = t.group(1)
 text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)  # drop YAML front matter
 text = re.sub(r"<!--p:1 [^>]*-->\n*", "", text)
 
@@ -93,7 +99,7 @@ html = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aristoteles Metafysiken. En läsning av boken Zeta</title>
+<title>{page_title}</title>
 <meta name="author" content="Peter Antman">
 <style>{css}</style>
 </head>

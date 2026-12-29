@@ -20,6 +20,8 @@ note: "Inlämningsuppgift för Per-Erik Malmnäs, ”originalverk”, ht 89, i t
 
 Alla 61 bilder (IMG_6725–IMG_6785) har gått att läsa.
 
+Se även den kortare texten [Aristoteles. Postseminarieuppgift](postseminarie.html), om substans, form och materia i *Metafysiken*.
+
 </div>
 
 ## Inledning
