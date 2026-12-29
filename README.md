@@ -6,7 +6,7 @@ Läs texten: **https://pra.github.io/aristoteles-zeta/**
 
 - `aristoteles-zeta.md` – avskriften (markdown med fotnoter; dolda markörer anger originalets sidor)
 - `postseminarie.md` / `postseminarie.html` – en kortare postseminarieuppgift om Aristoteles *Metafysik*: https://pra.github.io/aristoteles-zeta/postseminarie.html
-- `heidegger-destruktionen.md` / `.html` – arbetspapper om Heideggers *Vara och tid* § 6 (början saknas): https://pra.github.io/aristoteles-zeta/heidegger-destruktionen.html
+- `heidegger-destruktionen.md` / `.html` – arbetspapper/postseminarieuppgift om Heideggers *Varat och tiden* § 6: https://pra.github.io/aristoteles-zeta/heidegger-destruktionen.html
 - `index.html` – den publicerade sidan, byggd med `python build_zeta.py aristoteles-zeta.md index.html` (kräver paketet `markdown`)
 
 Texten är avskriven från fotografier av det maskinskrivna originalet. Uppenbara skrivfel är rättade; i övrigt följer texten originalet.

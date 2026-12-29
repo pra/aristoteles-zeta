@@ -22,7 +22,7 @@ Alla 61 bilder (IMG_6725–IMG_6785) har gått att läsa.
 
 Se även den kortare texten [Aristoteles. Postseminarieuppgift](postseminarie.html), om substans, form och materia i *Metafysiken*.
 
-Se också arbetspappret [Heidegger och destruktionen av ontologins historia](heidegger-destruktionen.html), om *Vara och tid* § 6 och Heideggers kritik av Aristoteles *ousia* som ”närvaro”.
+Se också arbetspappret [Paragraf sex i *Varat och tiden*: att få traditionen genomlyst](heidegger-destruktionen.html), en postseminarieuppgift om Heideggers § 6 och Heideggers kritik av Aristoteles *ousia* som ”närvaro”.
 
 </div>
 
