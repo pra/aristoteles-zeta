@@ -10,3 +10,7 @@ Läs texten: **https://pra.github.io/aristoteles-zeta/**
 - `index.html` – den publicerade sidan, byggd med `python build_zeta.py aristoteles-zeta.md index.html` (kräver paketet `markdown`)
 
 Texten är avskriven från fotografier av det maskinskrivna originalet. Uppenbara skrivfel är rättade; i övrigt följer texten originalet.
+
+## Paragraf sex i *Varat och tiden*: att få traditionen genomlyst
+
+Postseminarieuppgift för Hans Ruin, ett fristående arbete skilt från Aristoteles-texterna. Uppgiften läser § 6 i Heideggers *Varat och tiden*, om destruktionen av ontologins historia, och visar hur traditionsbegreppet växer fram ur tillvarons historiskhet. Tesen är att destruktionen är en kritik av *nuet*. Den riktar sig mot traditionens makt över tänkandet och inte, som hos Nietzsche och Derrida, mot makten i tänkandet. Därför liknar den mer ideologikritiken (Adorno) och Kants kritik. Liksom de har destruktionen en negativ sida, som upplöser det självklara, och en positiv sida, som ”inmutar” traditionen inom dess gränser. Sist följer uppgiften Heideggers skiss bakåt via Kant och Descartes till Aristoteles *ousia* som ”närvaro”. Sidan avslutas med en AI-analys av tesen.
