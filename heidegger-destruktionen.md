@@ -12,7 +12,7 @@ author: Peter Antman
 
 <div class="editor-note" markdown="1">
 
-**Om denna utgåva.** Ett arbetspapper med en läsning av § 6 i Heideggers *Varat och tiden*, ”Uppgiften att destruera ontologins historia”. Sidhänvisningarna inom parentes gäller den svenska översättningen. Texten hör till samma arbete som essän [Aristoteles Metafysiken. En läsning av boken Zeta](./): den slutar i Heideggers kritik av Aristoteles begrepp *ousia* som ”närvaro”.
+**Om denna utgåva.** Ett arbetspapper med en läsning av § 6 i Heideggers *Varat och tiden*, ”Uppgiften att destruera ontologins historia”. Sidhänvisningarna inom parentes gäller den svenska översättningen. Uppgiften skrevs för Hans Ruin och är ett fristående arbete, skilt från Aristoteles-texterna för Henrik Bohlin. Den slutar i Heideggers kritik av Aristoteles begrepp *ousia* som ”närvaro”, ett tema som även finns i essän [Aristoteles Metafysiken. En läsning av boken Zeta](./).
 
 Texten är avskriven från fotografier av det maskinskrivna originalet (fjorton sidor, IMG_6889–IMG_6902). Alla bilder gick att läsa. Personnumret på titelsidan är utelämnat. Originalet saknar sidnummer; numren i marginalen anger fotografiernas ordning. Uppenbara skrivfel har rättats tyst, och understrukna ord återges kursiverade. I övrigt följer texten originalet.
 
