@@ -514,3 +514,141 @@ I Z6[^red-1] återvänder Aristoteles till problemet om definitioner är en enhe
 Aristoteles arbetar här på nytt mot en platonsk tolkning, att människa skulle vara människa genom delaktighet i några universella former: djur och tvåfota. Men då skulle människan inte vara en enhet utan flera saker. Detta vill Aristoteles motarbeta. Och på nytt, den nya definitionsteorin: ”But if, as we say, one element is matter and another is form, and one is potentially and the other actually, the question will no longer be thought <!--p:61 img:IMG_6785-->a difficulty.” (1045a22) Men är det ingen svårighet längre? Aristoteles har i Z4 hävdat att materia aldrig kan ingå i en formula. Materien är nämligen det tillfälliga, och en formula kan inte innehålla något tillfälligt. I Z17 hävdar Aristoteles att ett tings existensgrund, dess essens, form eller formula, inte är ett element av den konkreta substansen, utan något annat vid sidan av, som gör materien till vad den är. Dessutom: om form prediceras om materia blir inte formen då något allmänt, en universal, eller är det materien som är det allmänna? Ytterligare ett problem: Substansen prediceras om materien och allt annat om substansen. Formen prediceras om materien, alltså form = substans. Men allt annat prediceras om de konkreta substanserna (form + materia). Går detta ihop?
 
 [^red-1]: *Redaktionell anmärkning:* Så i originalet. Sammanhanget och hänvisningen 1045a22 tyder på att det avser H6.
+
+## AI-analys av slutsatser och forskningsläge
+
+<div class="editor-note" markdown="1">
+
+Det här avsnittet ingår inte i originalet. Det skrevs i december 2026 av Claude (Anthropic) på författarens begäran. Det jämför essän med forskningen om bok Z före och efter 1990.
+
+</div>
+
+### Essäns fråga och slutsatser
+
+Essän läser bok Z som ett svar på frågan vad det varande i första hand är. Svaret, substansen, ska uppfylla två krav som drar åt olika håll:
+
+- Substansen ska vara ett "detta" (*tode ti*), något bestämt som kan existera separat.
+- Den ska vara det som definitionen fångar, essensen (*to ti ēn einai*), och alltså vara föremål för vetande.
+
+Vetande gäller det allmänna, och Z13 förnekar att något allmänt är substans. Därför uppstår en apori, en olöst motsägelse. Essän ställer upp den med Allan Codes schema: fyra satser som inte alla kan vara sanna samtidigt.
+
+Slutsatserna kan sammanfattas i tre led:
+
+1. Formen och essensen är de primära substanserna, tingens existensgrunder. De finns i tingen och är inte platonska idéer vid sidan av dem.
+2. Aristoteles lyckas inte förena kraven. Han ser problemet tydligt, men lösningarna flyttar det snarare än löser det. Lösningarna är artformen, den nya definitionsteorin i H och begreppsparet potentialitet och aktualitet i H6.
+3. Slutordets tes är att vi måste förutsätta att världen har en rationell ordning, men att vi bara når den genom allmänna, språkliga kategorier. Det som är i sig självt måste antas men kan inte vetas.
+
+Genom hela texten går dessutom en egen tolkningsidé. Substanserna är många, inte bara till antalet utan också till slaget, och varje form grundar en egen "vararegion", ett eget "varamodus".
+
+### Håller slutsatserna?
+
+**Det första ledet** är välgrundat. Det ligger nära vad de flesta tolkare, då som nu, skulle skriva under på. I Z7–17 pekar argumentet mot formen som primär substans: "By form I mean the essence of each thing and its primary substance" (1032b1–2).
+
+**Det andra ledet** är försvarbart men omstritt. Det motsvarar den läsning som tar Z som en aporetisk text, en text som prövar vägar utan att landa. Mot den står ett stort antal försök att visa att Aristoteles har en sammanhängande lösning. De följer i huvudsak två linjer:
+
+- *Formerna är individuella.* Sokrates form är en annan än Kallias form, och därför drabbas formen inte av Z13:s förbud mot allmänna substanser. Så argumenterar till exempel Frede & Patzig, Irwin och Witt.
+- *Artformen är allmän men ändå inte en universal i den mening Z13 avvisar.* Den prediceras inte om individerna utan om deras materia. Så argumenterar till exempel Loux, Lewis och Wedin.
+
+Essän snuddar vid den andra linjen i appendixets sista fråga, om formen prediceras om materien. Men den utvecklar inte tanken. Det är i dag kanske den mest spridda lösningen, och den hade gett essän ett tydligare svar på dess egen fråga. Den första linjen nämns i en not och läggs sedan åt sidan.
+
+Essän har också flera skarpa iakttagelser:
+
+- Den misstänker att delar av argumentationen i Z13 framförs med en motståndares röst. Där följer den Woods.
+- Den ser motsägelsen mellan Z8, där formen är ett "sådant", och kravet att substansen ska vara ett "detta".
+- Den noterar att H3 ifrågasätter om artefakter alls är substanser.
+- Den ser att H6 flyttar problemet om definitionens enhet till potentialitet och aktualitet. Den sista iakttagelsen är central i senare forskning, framför allt hos Gill (1989), där enhetsproblemet är bokens kärna.
+
+**Det tredje ledet** är essäns mest självständiga och minst aristoteliska del. Hos Aristoteles finns inget glapp mellan tingen och kategorierna. När vi vet något tar själen emot formen utan materien, så formen i intellektet och formen i tinget är en och samma (*De anima* III.4–8). Tanken att det som är i sig självt måste förutsättas men inte kan vetas kommer från Kant, inte från Aristoteles. Som tolkning av Z håller det inte. Som en filosofisk slutsats som läsningen leder fram till är det legitimt, och essän markerar själv att den här lämnar texten. Skillnaden hade ändå kunnat göras tydligare. Aporin i Z gäller vilket slags entitet som är substans. Den gäller inte om våra begrepp når verkligheten.
+
+**Idén om vararegioner** är släkt med Owens läsning av varat som fokalt (*pros hen*), där allt som är sägs vara i relation till substansen. Den är också släkt med Heideggers regionala ontologier. Formuleringen är ändå essäns egen. Idén förblir en antydan. För att bära skulle den behöva kopplas till Aristoteles tanke att varje vetenskap har sitt eget släkte av ting (*Andra analytiken* I.7, *Metafysiken* Γ2). Den skulle också behöva säga hur artformerna förhåller sig till varandra.
+
+Mindre punkter:
+
+- I appendixet står "I Z6"; sammanhanget och hänvisningen 1045a22 visar att det ska vara H6.
+- *substantia* och *subiectum* är båda latin och översätter grekiskans *hypokeimenon*.
+- Avsnittet om Z6, om ett ting och dess essens är identiska, återger snarare än reder ut svårigheterna i passagen.
+
+### Forskningsläget 1990
+
+Essän skrevs mitt i det mest intensiva årtiondet i forskningen om bok Z.
+
+**Bakgrunden:**
+
+- Ross stora kommentar (1924).
+- Jaegers utvecklingshistoriska läsning (1923), som såg *Metafysiken* som skikt från olika perioder.
+- Owens (1951) och Aubenque (1962), som båda läser varats problem som i grunden olöst. Aubenque ligger nära essäns andra slutsats.
+
+**Den analytiska debatten** tog fart 1957 med Albritton och Sellars, som diskuterade om formerna är individuella eller allmänna. Därefter kom:
+
+- Woods artikel om Z13 (1967).
+- Leshers formulering av dilemmat (1971).
+- Codes analys av Z13 (1978).
+- *Notes on Book Zeta* (Burnyeat m.fl., 1979), protokollet från London-gruppens seminarium 1975–1979.
+- Antologin *New Essays on Aristotle* (1984). Ur den hämtar essän Code och Lewis.
+
+**Strax före essän** kom flera stora arbeten:
+
+- Frede & Patzigs kommentar (1988), med den mest genomarbetade tesen om individuella former.
+- Furth (1988), Irwin (1988), Gill (1989) och Witt (1989).
+
+Essän använder den engelskspråkiga artikeldebatten väl men har inte med dessa nya böcker. Det är förståeligt för ett kursarbete. Frede & Patzig var helt ny, på tyska och i två band.
+
+### Efter 1990
+
+Debatten har fortsatt:
+
+- **1990-talet.** Loux (1991) och Lewis (1991) utvecklade läsningen att formen prediceras om materien. Bostocks kommentar (1994) är skeptisk och ser verklig osammanhang i texten.
+- **Wedin (2000)** försöker förena *Kategorierna* och Z i en enda teori.
+- **Burnyeat (2001)** läser Z som byggd i skikt. Där finns ett "logiskt" anslag (*logikōs*), som utgår från definition och predikation, och ett "fysiskt" anslag, som utgår från materia, form och tillblivelse. Det ger visst stöd åt essäns intryck att boken rymmer flera trådar som inte är bundna samman.
+- **Galluzzo & Mariani (2006)** ger en översikt över hela debatten.
+- **Peramatzis (2011)** behandlar prioritetsbegreppet.
+- **Menn** arbetar fortfarande på en omfattande läsning av hela *Metafysiken*.
+
+Parallellt har essens, form och hylomorfism, läran att tingen är sammansatta av form och materia, kommit tillbaka i samtida metafysik:
+
+- Fine (1994) argumenterar för att essens inte kan reduceras till nödvändighet.
+- Koslicki (2018) utvecklar en hylomorfisk teori i dialog med Aristoteles.
+
+Frågorna i Z är alltså inte bara historiska.
+
+Det finns ingen konsensus om dilemmat. Grovt finns tre huvudpositioner:
+
+- formerna är individuella,
+- artformen är allmän men inte en universal i Z13:s mening,
+- Z är aporetisk eller skiktad och har ingen enhetlig lösning.
+
+Essän hör hemma i den tredje gruppen, med viss sympati för den andra.
+
+### Sammanfattande bedömning
+
+Essäns styrka är att den ser att spänningen mellan "detta" och definierbarhet organiserar hela boken, och att den låter spänningen stå öppen i stället för att tvinga fram en lösning. Det är en position som fortfarande har försvarare, och Burnyeats karta gav den senare stöd. Svagheten är att slutordet läser in ett kunskapsteoretiskt problem som är Kants snarare än Aristoteles.
+
+Slutordets fråga är ändå fortfarande levande: beror världens ordning på världens egen struktur eller på våra kategorier? I dag ställs den i debatten mellan realism och konventionalism om struktur i metafysiken. Den ställs också i diskussionen om vilka strukturer som uppstår i system som lär sig av stora mängder språk.
+
+### Litteratur (urval)
+
+- Albritton, R. "Forms of Particular Substances in Aristotle's Metaphysics", *Journal of Philosophy* 54 (1957).
+- Aubenque, P. *Le problème de l'être chez Aristote*. Paris: PUF, 1962.
+- Bostock, D. *Aristotle: Metaphysics Books Z and H*. Oxford: Clarendon, 1994.
+- Burnyeat, M. m.fl. *Notes on Book Zeta of Aristotle's Metaphysics*. Oxford: Sub-faculty of Philosophy, 1979 (seminarium i London 1975–1979).
+- Burnyeat, M. *A Map of Metaphysics Zeta*. Pittsburgh: Mathesis, 2001.
+- Code, A. "No Universal Is a Substance: An Interpretation of Metaphysics Z 13, 1038b8–15", *Paideia*, specialnummer (1978).
+- Code, A. "The Aporematic Approach to Primary Being in Metaphysics Z", *Canadian Journal of Philosophy*, suppl. 10 (1984).
+- Fine, K. "Essence and Modality", *Philosophical Perspectives* 8 (1994).
+- Frede, M. & Patzig, G. *Aristoteles „Metaphysik Z“: Text, Übersetzung und Kommentar*, 2 band. München: C.H. Beck, 1988.
+- Furth, M. *Substance, Form and Psyche: An Aristotelean Metaphysics*. Cambridge: CUP, 1988.
+- Galluzzo, G. & Mariani, M. *Aristotle's Metaphysics Book Z: The Contemporary Debate*. Pisa: Edizioni della Normale, 2006.
+- Gill, M. L. *Aristotle on Substance: The Paradox of Unity*. Princeton: PUP, 1989.
+- Irwin, T. *Aristotle's First Principles*. Oxford: Clarendon, 1988.
+- Jaeger, W. *Aristoteles: Grundlegung einer Geschichte seiner Entwicklung*. Berlin: Weidmann, 1923.
+- Koslicki, K. *Form, Matter, Substance*. Oxford: OUP, 2018.
+- Lesher, J. "Aristotle on Form, Substance, and Universals: A Dilemma", *Phronesis* 16 (1971).
+- Lewis, F. A. *Substance and Predication in Aristotle*. Cambridge: CUP, 1991.
+- Loux, M. *Primary Ousia: An Essay on Aristotle's Metaphysics Z and H*. Ithaca: Cornell UP, 1991.
+- Owens, J. *The Doctrine of Being in the Aristotelian Metaphysics*. Toronto: PIMS, 1951.
+- Peramatzis, M. *Priority in Aristotle's Metaphysics*. Oxford: OUP, 2011.
+- Ross, W. D. *Aristotle's Metaphysics*, 2 band. Oxford: Clarendon, 1924.
+- Sellars, W. "Substance and Form in Aristotle", *Journal of Philosophy* 54 (1957).
+- Wedin, M. *Aristotle's Theory of Substance: The Categories and Metaphysics Zeta*. Oxford: OUP, 2000.
+- Witt, C. *Substance and Essence in Aristotle: An Interpretation of Metaphysics VII–IX*. Ithaca: Cornell UP, 1989.
+- Woods, M. J. "Problems in Metaphysics Z, Chapter 13", i J. M. E. Moravcsik (red.), *Aristotle: A Collection of Critical Essays*. New York: Doubleday, 1967.
